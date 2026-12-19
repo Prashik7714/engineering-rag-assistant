@@ -1,0 +1,39 @@
+﻿# Python environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python cache and generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local research data and generated databases
+/data/
+/embeddings/
+/vector_database/
+
+# Large research and video files
+*.pdf
+*.ravi
+*.wmv
+*.mp4
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

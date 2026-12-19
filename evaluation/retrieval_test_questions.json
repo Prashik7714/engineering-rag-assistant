@@ -1,0 +1,44 @@
+[
+    {
+        "question": "What are the different cooling techniques used in electric vehicle batteries?",
+        "relevant_sources": [
+            "Review-of-battery-thermal-management-systems_2024_Renewable-and-Sustainable-.pdf",
+            "energies-15-04227-v2.pdf",
+            "s40789-022-00494-0.pdf"
+        ]
+    },
+    {
+        "question": "What are the advantages of liquid cooling compared with air cooling?",
+        "relevant_sources": [
+            "Review-of-battery-thermal-management-systems_2024_Renewable-and-Sustainable-.pdf",
+            "energies-15-04227-v2.pdf"
+        ]
+    },
+    {
+        "question": "What is the role of a battery management system in an electric vehicle?",
+        "relevant_sources": [
+            "s40789-022-00494-0.pdf",
+            "wevj-14-00247-v2.pdf"
+        ]
+    },
+
+    {
+      "question": "How does battery temperature affect lithium-ion battery degradation?",
+       "relevant_sources": [
+         "Review-of-battery-thermal-management-systems_2024_Renewable-and-Sustainable-.pdf",
+         "s41467-025-57968-3.pdf",
+         "review-on-degradation-mechanism-and-healt_2023_journal-of-traffic-and-transp.pdf"
+       ]
+    },
+
+    {
+
+    "question": "What are the differences between LFP and NMC battery chemistries?",
+    "relevant_sources": [
+        "1-s2.0-S0927796X24000275-main.pdf",
+        "batteries-10-00424.pdf",
+        "s41467-020-15355-0.pdf"
+    ]
+}
+
+]

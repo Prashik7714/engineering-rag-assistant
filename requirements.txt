@@ -1,0 +1,7 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+numpy
+qdrant-client
+rank-bm25
+ollama
