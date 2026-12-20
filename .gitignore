@@ -37,3 +37,6 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# DeepEval local cache
+.deepeval/

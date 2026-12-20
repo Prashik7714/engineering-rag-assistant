@@ -1,0 +1,137 @@
+[
+    {
+        "question_number": 1,
+        "question": "What are the different cooling techniques used in electric vehicle batteries?",
+        "metric": "AnswerRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because the response is perfectly relevant.",
+        "status": "completed"
+    },
+    {
+        "question_number": 1,
+        "question": "What are the different cooling techniques used in electric vehicle batteries?",
+        "metric": "FaithfulnessMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because there are no contradictions.",
+        "status": "completed"
+    },
+    {
+        "question_number": 1,
+        "question": "What are the different cooling techniques used in electric vehicle batteries?",
+        "metric": "ContextualRelevancyMetric",
+        "score": 0.6,
+        "passed": false,
+        "reason": "The score is 0.60 because the context has relevant electric vehicle battery cooling statements (e.g., active/passive strategies) but also irrelevant solar photovoltaic statements (as per irrelevancy reasons: 'Thermoelectric cooling for solar phot: 0.60 because the context has relevant electric vehicle battery cooling statements (e.g., active/passive strategies) but also irrelevant solar photovoltaic statements (as per irrelevancy reasons: 'Thermoelectric cooling for solar photovoltaic systems').",
+        "status": "completed"
+    },
+    {
+        "question_number": 2,
+        "question": "What are the advantages of liquid cooling compared with air cooling?",
+        "metric": "AnswerRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because it's perfectly relevant.",
+        "status": "completed"
+    },
+    {
+        "question_number": 2,
+        "question": "What are the advantages of liquid cooling compared with air cooling?",
+        "metric": "FaithfulnessMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because there are no contradictions.",
+        "status": "completed"
+    },
+    {
+        "question_number": 2,
+        "question": "What are the advantages of liquid cooling compared with air cooling?",
+        "metric": "ContextualRelevancyMetric",
+        "score": null,
+        "passed": false,
+        "reason": "call timed out after 88.5s (per attempt). Increase DEEPEVAL_PER_ATTEMPT_TIMEOUT_SECONDS_OVERRIDE (None disables) or reduce work per attempt.",
+        "status": "failed"
+    },
+    {
+        "question_number": 3,
+        "question": "What is the role of a battery management system in an electric vehicle?",
+        "metric": "AnswerRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because the output is perfectly relevant with no irrelevant statements.",
+        "status": "completed"
+    },
+    {
+        "question_number": 3,
+        "question": "What is the role of a battery management system in an electric vehicle?",
+        "metric": "FaithfulnessMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because there are no contradictions.",
+        "status": "completed"
+    },
+    {
+        "question_number": 3,
+        "question": "What is the role of a battery management system in an electric vehicle?",
+        "metric": "ContextualRelevancyMetric",
+        "score": 0.4444444444444444,
+        "passed": false,
+        "reason": "The score is 0.44 because the context focuses on BTMS (irrelevant) as stated in the reasons (e.g., 'The battery thermal management system aims to control the battery temperature...') but has relevant BMS statements (e.g., 'The BMS in the battery pack has several functions...').",
+        "status": "completed"
+    },
+    {
+        "question_number": 4,
+        "question": "How does battery temperature affect lithium-ion battery degradation?",
+        "metric": "AnswerRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because the response is perfectly relevant.",
+        "status": "completed"
+    },
+    {
+        "question_number": 4,
+        "question": "How does battery temperature affect lithium-ion battery degradation?",
+        "metric": "FaithfulnessMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because there are no contradictions.",
+        "status": "completed"
+    },
+    {
+        "question_number": 4,
+        "question": "How does battery temperature affect lithium-ion battery degradation?",
+        "metric": "ContextualRelevancyMetric",
+        "score": 0.8461538461538461,
+        "passed": true,
+        "reason": "The score is 0.85 because the retrieval context has two irrelevant statements that do not address temperature effects on degradation (e.g., 'Battery voltage, current, and temperature can only be measured directly' and 'Through SOC, the remaining battery power and capacity can be determined, and through SOH, the remaining useful life of the battery can be determined') but also contains relevant statements such as 'The capacity loss at 10°C is larger than at 40°C'.",
+        "status": "completed"
+    },
+    {
+        "question_number": 5,
+        "question": "What are the differences between LFP and NMC battery chemistries?",
+        "metric": "AnswerRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because the response is perfectly relevant.",
+        "status": "completed"
+    },
+    {
+        "question_number": 5,
+        "question": "What are the differences between LFP and NMC battery chemistries?",
+        "metric": "FaithfulnessMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "The score is 1.00 because there are no contradictions.",
+        "status": "completed"
+    },
+    {
+        "question_number": 5,
+        "question": "What are the differences between LFP and NMC battery chemistries?",
+        "metric": "ContextualRelevancyMetric",
+        "score": 1.0,
+        "passed": true,
+        "reason": "Perfect! Context details LFP's lower energy density and 20-30% cost reduction vs NMC.",
+        "status": "completed"
+    }
+]
